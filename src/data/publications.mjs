@@ -1,5 +1,32 @@
 export const publications = [
   {
+    title:
+      "Generalized Tensor Parallelism: Powering Trillion-Parameter LLM Training at 10+ EFLOP/s",
+    date: "2026-11-24",
+    authors: [
+      { name: "Shiqing Fan" },
+      { name: "Deepak Narayanan" },
+      { name: "Jimmy Zhang" },
+      { name: "Jiangfei Duan", owner: true },
+      { name: "Prajwal Singhania" },
+      { name: "Haoran Zhang" },
+      { name: "Wanying Wang" },
+      { name: "Philip Monk" },
+      { name: "Xuwen Chen" },
+      { name: "Jared Casper" },
+      { name: "Jun Yang" },
+      { name: "Mohammad Shoeybi" },
+      { name: "Bryan Catanzaro" },
+      { name: "Vijay Anand Korthikanti" },
+    ],
+    venue: "arXiv technical report, November 2026.",
+    links: [
+      { label: "Paper", href: "https://arxiv.org/abs/2611.32057" },
+      { label: "Code", href: "https://github.com/NVIDIA/Megatron-LM" },
+      { label: "Blog", href: "https://research.nvidia.com/labs/nemotron/gtp/" },
+    ],
+  },
+  {
     title: "Zepp: Accelerating Distributed MoE Serving under Relaxed Balance Constraints",
     date: "2026-10-08",
     authors: [
